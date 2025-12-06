@@ -1,0 +1,2 @@
+Saya belajar cara membuat repository Git baru menggunakan perintah git init dan mengecek statusnya dengan git status.
+
